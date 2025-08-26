@@ -37,7 +37,6 @@ class Adventure extends Movie {
                 "Pleasant Scene",
                 "Scary Music",
                 "Something Bad Happens");
-        System.out.println("Adventure movie ends");
     }
 
     public void watchAdventure() {
@@ -59,11 +58,10 @@ class Comedy extends Movie {
                 "Something funny happens",
                 "Something even funnier happens",
                 "Happy Ending");
-        System.out.println("Comedy movie ends");
     }
 
     public void watchComedy() {
-        System.out.println("Watching Comedy");
+        System.out.println("Watching a Comedy!");
     }
 }
 
@@ -81,11 +79,10 @@ class ScienceFiction extends Movie {
                 "Bad Aliens do Bad Stuff",
                 "Space Guys Chase Aliens",
                 "Planet Blows Up");
-        System.out.println("Science movie ends");
     }
 
     public void watchScienceFiction() {
-        System.out.println("Watching Science Fiction");
+        System.out.println("Watching a Science Fiction Thriller!");
     }
 }
 
@@ -125,7 +122,6 @@ class Documentary extends Movie {
                 "Documentary",
                 "History of the World   ",
                 "Learn something new");
-        System.out.println("Documentary ends");
     }
 
     public void watchDocumentary() {
